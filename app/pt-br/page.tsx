@@ -26,9 +26,12 @@ const copy: HomeCopy = {
       detail: "1/semana → 2–6/dia"
     },
     {
-      label: "clientes nos EUA",
-      value: "4",
-      detail: "governo · bancos de sangue · estoque · geolocalização"
+      label: "clientes",
+      split: [
+        { label: "EUA", count: 4 },
+        { label: "BR", count: 5 }
+      ],
+      detail: "gov. EUA · banco · SaaS · consultoria AWS"
     },
     {
       label: "certificações",

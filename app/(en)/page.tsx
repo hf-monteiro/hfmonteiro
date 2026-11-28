@@ -42,9 +42,12 @@ const copy: HomeCopy = {
       detail: "1/week → 2–6/day"
     },
     {
-      label: "US clients",
-      value: "4",
-      detail: "gov · blood banking · inventory · geolocation"
+      label: "clients",
+      split: [
+        { label: "US", count: 4 },
+        { label: "BR", count: 5 }
+      ],
+      detail: "US gov · banking · SaaS · AWS consulting"
     },
     {
       label: "certifications",

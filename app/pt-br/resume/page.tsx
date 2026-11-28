@@ -9,7 +9,7 @@ export const metadata = {
 const copy: ResumeCopy = {
   title: "Currículo",
   metrics: [
-    { label: "experiência", value: "15+ anos", detail: "~7 em plataformas cloud" },
+    { label: "experiência", value: "16+ anos", detail: "~7 em plataformas cloud" },
     { label: "clientes nos EUA", value: "4", detail: "governo · bancos de sangue · estoque · geolocalização" },
     { label: "usuários atendidos", value: "16M+", detail: "plataforma bancária regulada" },
     { label: "certificações", value: "7", detail: "AWS ×4 · GCP ×2 · GitLab" }
@@ -20,7 +20,7 @@ const copy: ResumeCopy = {
   units: { y: "a", m: "m" },
   certStatus: { active: "ativa", expires: "vence", issued: "emitida" },
   summaryBody:
-    "Senior DevOps e Platform Engineer com 15+ anos em infraestrutura, incluindo cerca de 7 anos em plataformas cloud, com foco em plataformas AWS multi-conta, networking híbrido, Kubernetes (Amazon EKS), Infrastructure as Code e Site Reliability Engineering. Atuação hands-on em arquitetura e produção para 4 clientes dos EUA, entre governo e SaaS (bancos de sangue, gestão de estoque, geolocalização), e anteriormente em um dos maiores bancos digitais do Brasil (16M+ usuários). Padronizei CI/CD levando times de 1 deploy por semana para 2–6 por dia.",
+    "Senior DevOps e Platform Engineer com 16+ anos em infraestrutura, incluindo cerca de 7 anos em plataformas cloud, com foco em plataformas AWS multi-conta, networking híbrido, Kubernetes (Amazon EKS), Infrastructure as Code e Site Reliability Engineering. Atuação hands-on em arquitetura e produção para 4 clientes dos EUA, entre governo e SaaS (bancos de sangue, gestão de estoque, geolocalização), e anteriormente em um dos maiores bancos digitais do Brasil (16M+ usuários). Padronizei CI/CD levando times de 1 deploy por semana para 2–6 por dia.",
   download: "Baixar PDF",
   contact: "Contato",
   certsTitle: "Certificações",
@@ -81,7 +81,7 @@ const copy: ResumeCopy = {
       company: "KXC Tecnologia",
       period: "Jun 2020 - Sep 2021",
       items: [
-        "Arquitetei soluções AWS com Terraform e ferramentas AWS de CI/CD (CodePipeline, CodeDeploy) para clientes corporativos.",
+        "Arquitetei soluções AWS com Terraform e ferramentas AWS de CI/CD (CodePipeline, CodeDeploy) para clientes corporativos de um grande AWS Partner no Brasil.",
         "Automatizei deploys com AWS CodePipeline, GitHub e GitLab, substituindo releases manuais.",
         "Liderei migrações em larga escala de workloads legados para a AWS."
       ]

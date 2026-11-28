@@ -15,7 +15,8 @@ export type HomeCopy = {
   meta: string[];
   summary: string;
   buttons: { caseStudies: string; labs: string; resume: string };
-  metrics: { label: string; value: string; detail: string }[];
+  // `split` replaces the value with its total and draws a proportional bar.
+  metrics: { label: string; value?: string; detail: string; split?: { label: string; count: number }[] }[];
   services: { title: string; health: string; env: string; link: string };
   events: { title: string; items: { when: string; kind: string; text: string }[] };
   stack: { title: string; groups: { label: string; items: string }[] };
@@ -48,7 +49,10 @@ export default function HomeView({ lang, copy: t }: { lang: Lang; copy: HomeCopy
           <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
             {t.metrics.map((m) => (
               <Panel key={m.label} title={m.label}>
-                <p className="text-2xl font-semibold tracking-tight text-highlight">{m.value}</p>
+                <p className="text-2xl font-semibold tracking-tight text-highlight">
+                  {m.split ? m.split.reduce((sum, s) => sum + s.count, 0) : m.value}
+                </p>
+                {m.split && <MetricSplit split={m.split} />}
                 <p className="mt-1 text-xs text-night-400">{m.detail}</p>
               </Panel>
             ))}
@@ -117,5 +121,27 @@ export default function HomeView({ lang, copy: t }: { lang: Lang; copy: HomeCopy
         </div>
       </Container>
     </main>
+  );
+}
+
+const splitColors = ["bg-accent", "bg-success"];
+
+function MetricSplit({ split }: { split: { label: string; count: number }[] }) {
+  return (
+    <div className="mt-2">
+      <div className="flex h-1.5 gap-0.5 overflow-hidden rounded-full" aria-hidden="true">
+        {split.map((s, i) => (
+          <span key={s.label} className={splitColors[i % splitColors.length]} style={{ flexGrow: s.count }} />
+        ))}
+      </div>
+      <p className="mt-1.5 flex flex-wrap gap-x-3 font-mono text-xs text-night-300">
+        {split.map((s, i) => (
+          <span key={s.label} className="inline-flex items-center gap-1.5">
+            <span aria-hidden="true" className={`h-2 w-2 rounded-sm ${splitColors[i % splitColors.length]}`} />
+            {s.label} {s.count}
+          </span>
+        ))}
+      </p>
+    </div>
   );
 }
