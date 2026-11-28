@@ -87,9 +87,9 @@ const notes: Record<Lang, Note[]> = {
         {
           heading: "DNS Strategy",
           body: [
-            "The final DNS strategy uses the same internal domain in both App and Ingress VPCs, such as int.arc-one.com. This avoids ALB host-header rewrites and avoids Istio or Envoy translation workarounds.",
-            "With the same hostname everywhere, the client uses the name that Istio already expects, for example dashboard.int.arc-one.com. The result is simpler routing, fewer moving parts, and unchanged Istio VirtualServices.",
-            "A key Route53 constraint shaped the design: a VPC cannot be associated with two Private Hosted Zones that have the same name. Each VPC can only have one int.arc-one.com zone association path."
+            "The final DNS strategy uses the same internal domain in both App and Ingress VPCs, such as int.example.com. This avoids ALB host-header rewrites and avoids Istio or Envoy translation workarounds.",
+            "With the same hostname everywhere, the client uses the name that Istio already expects, for example dashboard.int.example.com. The result is simpler routing, fewer moving parts, and unchanged Istio VirtualServices.",
+            "A key Route53 constraint shaped the design: a VPC cannot be associated with two Private Hosted Zones that have the same name. Each VPC can only have one int.example.com zone association path."
           ]
         },
         {
@@ -197,9 +197,9 @@ const notes: Record<Lang, Note[]> = {
         {
           heading: "Estratégia de DNS",
           body: [
-            "A estratégia final de DNS usa o mesmo domínio interno nas VPCs de App e Ingress, como int.arc-one.com. Isso evita rewrite de host-header no ALB e evita workarounds de tradução no Istio ou Envoy.",
-            "Com o mesmo hostname em todos os lugares, o cliente usa o nome que o Istio já espera, por exemplo dashboard.int.arc-one.com. O resultado é um roteamento mais simples, com menos peças móveis e sem mudança nas VirtualServices do Istio.",
-            "Uma limitação importante do Route53 influenciou o desenho: uma VPC não pode ser associada a duas Private Hosted Zones com o mesmo nome. Cada VPC só pode ter um caminho de associação para int.arc-one.com."
+            "A estratégia final de DNS usa o mesmo domínio interno nas VPCs de App e Ingress, como int.example.com. Isso evita rewrite de host-header no ALB e evita workarounds de tradução no Istio ou Envoy.",
+            "Com o mesmo hostname em todos os lugares, o cliente usa o nome que o Istio já espera, por exemplo dashboard.int.example.com. O resultado é um roteamento mais simples, com menos peças móveis e sem mudança nas VirtualServices do Istio.",
+            "Uma limitação importante do Route53 influenciou o desenho: uma VPC não pode ser associada a duas Private Hosted Zones com o mesmo nome. Cada VPC só pode ter um caminho de associação para int.example.com."
           ]
         },
         {

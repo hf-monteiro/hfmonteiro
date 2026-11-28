@@ -26,9 +26,9 @@ const copy: HomeCopy = {
       detail: "1/semana → 2–6/dia"
     },
     {
-      label: "experiência",
-      value: "15+ anos",
-      detail: "~7 em plataformas cloud"
+      label: "clientes nos EUA",
+      value: "4",
+      detail: "governo · bancos de sangue · estoque · geolocalização"
     },
     {
       label: "certificações",

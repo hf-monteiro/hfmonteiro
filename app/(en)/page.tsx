@@ -42,9 +42,9 @@ const copy: HomeCopy = {
       detail: "1/week → 2–6/day"
     },
     {
-      label: "experience",
-      value: "15+ yrs",
-      detail: "~7 on cloud platforms"
+      label: "US clients",
+      value: "4",
+      detail: "gov · blood banking · inventory · geolocation"
     },
     {
       label: "certifications",
