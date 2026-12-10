@@ -22,7 +22,7 @@ const copy: ResumeCopy = {
     { label: "experience", value: "15+ yrs", detail: "~7 on cloud platforms" },
     { label: "US clients", value: "4", detail: "gov · blood banking · inventory · geolocation" },
     { label: "users served", value: "16M+", detail: "regulated banking platform" },
-    { label: "certifications", value: "7", detail: "AWS ×4 · GCP ×2 · GitLab" }
+    { label: "certifications", value: "8", detail: "AWS ×4 · GCP ×2 · Anthropic · GitLab" }
   ],
   timelineTitle: "career timeline",
   legend: { work: "role", study: "education" },
@@ -35,6 +35,7 @@ const copy: ResumeCopy = {
   contact: "Contact",
   certsTitle: "Certifications",
   certs: [
+    "Anthropic Claude Certified Architect – Foundations (2026–2027)",
     "AWS Certified Advanced Networking – Specialty (2025–2028)",
     "AWS Certified DevOps Engineer – Professional (2024–2027)",
     "AWS Certified Developer – Associate (2023–2027)",
@@ -73,6 +74,7 @@ const copy: ResumeCopy = {
         "Set up GitOps deployments to Amazon EKS with Argo CD and reusable Terraform modules.",
         "Led a DevOps team for a high-security US client (May–Jul 2022), standardizing Terraform and Ansible provisioning across Windows and Linux.",
         "Built GitLab CI and AWS CodePipeline pipelines that automated build, test, and deploy.",
+        "Use Claude Code daily for Terraform module creation and refactoring, AWS architecture design, GitLab CI/CD pipeline development, and production troubleshooting.",
         "Ran highly available RDS and Aurora (PostgreSQL/MySQL) clusters with Multi-AZ automated failover."
       ]
     },

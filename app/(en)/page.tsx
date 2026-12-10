@@ -51,8 +51,8 @@ const copy: HomeCopy = {
     },
     {
       label: "certifications",
-      value: "7",
-      detail: "AWS ×4 · GCP ×2 · GitLab"
+      value: "8",
+      detail: "AWS ×4 · GCP ×2 · Anthropic · GitLab"
     }
   ],
   services: {
@@ -132,6 +132,10 @@ const copy: HomeCopy = {
       {
         label: "observability",
         items: "Datadog, CloudWatch, New Relic"
+      },
+      {
+        label: "ai-assisted",
+        items: "Claude Code"
       }
     ]
   },
