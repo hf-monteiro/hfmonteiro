@@ -22,27 +22,29 @@ const copy: ResumeCopy = {
     { label: "experience", value: "15+ yrs", detail: "~7 on cloud platforms" },
     { label: "US clients", value: "4", detail: "gov · blood banking · inventory · geolocation" },
     { label: "users served", value: "16M+", detail: "regulated banking platform" },
-    { label: "certifications", value: "8", detail: "AWS ×4 · GCP ×2 · Anthropic · GitLab" }
+    { label: "certifications", value: "7", detail: "AWS ×4 · GCP · Anthropic · GitLab" }
   ],
   timelineTitle: "career timeline",
   legend: { work: "role", study: "education" },
   current: "current",
   units: { y: "y", m: "m" },
-  certStatus: { active: "active", expires: "expires", issued: "issued" },
+  certStatus: { active: "active", expires: "expires", expired: "expired" },
   summaryBody:
     "Senior DevOps and Platform Engineer with 15+ years in infrastructure, including about 7 years on cloud platforms, focused on AWS multi-account platforms, hybrid networking, Kubernetes (Amazon EKS), Infrastructure as Code, and Site Reliability Engineering. Hands-on in architecture and production for 4 US clients across government and SaaS (blood banking, inventory management, geolocation), and earlier at one of Brazil's largest digital banks (16M+ users). Standardized CI/CD to take teams from 1 deploy per week to 2–6 per day.",
   download: "Download PDF",
   contact: "Contact",
   certsTitle: "Certifications",
   certs: [
-    "Anthropic Claude Certified Architect – Foundations (2026–2027)",
-    "AWS Certified Advanced Networking – Specialty (2025–2028)",
-    "AWS Certified DevOps Engineer – Professional (2024–2027)",
-    "AWS Certified Developer – Associate (2023–2027)",
-    "AWS Certified Cloud Practitioner (2020–2027)",
-    "GCP Professional Cloud Developer (2025–2027)",
-    "GCP Professional Cloud Architect (2024–2026)",
-    "GitLab Certified Associate (2021)"
+    "Anthropic Claude Certified Architect – Foundations (Dec 2026 - Dec 2027)",
+    "AWS Certified Advanced Networking – Specialty (Jun 2025 - Jun 2028)",
+    "AWS Certified DevOps Engineer – Professional (Aug 2024 - Aug 2027)",
+    "AWS Certified Developer – Associate (Oct 2023 - Aug 2027)",
+    "AWS Certified Cloud Practitioner (Jun 2020 - Aug 2027)",
+    "GCP Professional Cloud Developer (Sep 2025 - Sep 2027)",
+    "GitLab Certified Associate (Sep 2021)",
+    "GCP Professional Cloud Architect (Jun 2024 - Jun 2026)",
+    "Certified SAFe® 6 Practitioner (Nov 2024 - Nov 2025)",
+    "AWS Certified SysOps Administrator – Associate (Aug 2021 - Aug 2024)"
   ],
   educationTitle: "Education",
   education: [

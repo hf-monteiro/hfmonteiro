@@ -51,8 +51,8 @@ const copy: HomeCopy = {
     },
     {
       label: "certifications",
-      value: "8",
-      detail: "AWS ×4 · GCP ×2 · Anthropic · GitLab"
+      value: "7",
+      detail: "AWS ×4 · GCP · Anthropic · GitLab"
     }
   ],
   services: {

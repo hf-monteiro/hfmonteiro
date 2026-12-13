@@ -19,7 +19,7 @@ export type ResumeCopy = {
   legend: { work: string; study: string };
   current: string;
   units: { y: string; m: string };
-  certStatus: { active: string; expires: string; issued: string };
+  certStatus: { active: string; expires: string; expired: string };
   summaryBody: string;
   download: string;
   contact: string;
@@ -114,16 +114,17 @@ function formatTenure(span: Span, units: ResumeCopy["units"]) {
   return [y ? `${y}${units.y}` : "", m ? `${m}${units.m}` : ""].filter(Boolean).join(" ");
 }
 
-// "AWS Certified ... (2025–2028)" → name, validity text, and whether it is active now.
+// "AWS Certified ... (Jun 2025 - Jun 2028)" → name, validity years, and status at build time.
+// Expiry is known to the month, so a cert expiring this month shows "expires", earlier ones "expired";
+// a cert with no expiry date is always active.
 function splitCert(cert: string) {
   const match = cert.match(/^(.*?)\s*\(([^)]+)\)$/);
-  if (!match) return { name: cert, years: "", status: "issued" as const };
-  const [from, to] = match[2].split(/[–-]/).map((y) => Number(y.trim()));
-  const year = Math.floor(NOW / 12);
-  // Only the validity years are known, not the month, so a cert ending this
-  // year is reported as "expires", never as active.
-  const status = !to ? "issued" : from <= year && year < to ? "active" : year === to ? "expires" : "issued";
-  return { name: match[1], years: match[2], to, status: status as "active" | "expires" | "issued" };
+  if (!match) return { name: cert, years: "", status: "active" as const };
+  const [from, to = ""] = match[2].split(/\s+-\s+/);
+  const end = toMonth(to, "end");
+  const years = [from, to].filter(Boolean).map((part) => part.trim().split(/\s+/).pop()).join("–");
+  const status = end === null || end > NOW ? "active" : end === NOW ? "expires" : "expired";
+  return { name: match[1], years, to: Math.floor((end ?? 0) / 12), status: status as "active" | "expires" | "expired" };
 }
 
 function Timeline({ copy: t }: { copy: ResumeCopy }) {
@@ -188,7 +189,8 @@ function Timeline({ copy: t }: { copy: ResumeCopy }) {
 }
 
 export default function ResumeView({ lang, copy: t }: { lang: Lang; copy: ResumeCopy }) {
-  const certs = t.certs.map(splitCert);
+  // Valid certs first, expired ones after; copy order is kept within each group.
+  const certs = t.certs.map(splitCert).sort((a, b) => Number(a.status === "expired") - Number(b.status === "expired"));
 
   return (
     <main>
@@ -233,7 +235,7 @@ export default function ResumeView({ lang, copy: t }: { lang: Lang; copy: Resume
                     key={cert.name}
                     className="flex items-center justify-between gap-4 border-b border-night-800 py-2.5 text-sm"
                   >
-                    <span className="text-night-200">{cert.name}</span>
+                    <span className={cert.status === "expired" ? "text-night-400" : "text-night-200"}>{cert.name}</span>
                     <span className="flex shrink-0 items-center gap-2 font-mono text-xs">
                       <span className="text-night-400">{cert.years}</span>
                       <span
