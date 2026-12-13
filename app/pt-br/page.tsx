@@ -49,6 +49,11 @@ const copy: HomeCopy = {
     title: "event log · carreira",
     items: [
       {
+        when: "2026",
+        kind: "cert",
+        text: "Claude Certified Architect – Foundations"
+      },
+      {
         when: "2025",
         kind: "cert",
         text: "AWS Advanced Networking – Specialty"
