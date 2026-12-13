@@ -44,7 +44,7 @@ const copy: LabsCopy = {
       repo: "aws-tf-simple-eks",
       links: [{ label: "View repo", href: "https://github.com/hf-monteiro/aws-tf-simple-eks" }],
       desc:
-        "Private EKS with Karpenter, ArgoCD GitOps, IRSA, External Secrets, and VPC endpoints.",
+        "EKS with IRSA, External Secrets, Aurora MySQL, and VPC endpoints, plus Karpenter v1 and ArgoCD manifests.",
       kind: "kubernetes"
     },
     {
@@ -64,6 +64,14 @@ const copy: LabsCopy = {
       kind: "terraform"
     },
     {
+      title: "EC2 Terraform Labs",
+      repo: "aws-tf-ec2-labs",
+      links: [{ label: "View repo", href: "https://github.com/hf-monteiro/aws-tf-ec2-labs" }],
+      desc:
+        "EC2 workloads from shared modules: Windows instances behind an ALB with RDS primary/replica (Terragrunt), Ansible Automation Platform, and a Chocolatey package server.",
+      kind: "terraform"
+    },
+    {
       title: "Packer STIG Image Hardening",
       repo: "packer-{rhel,win}-stigs",
       links: [
@@ -71,7 +79,7 @@ const copy: LabsCopy = {
         { label: "Windows", href: "https://github.com/hf-monteiro/packer-win-stigs" }
       ],
       desc:
-        "Hardened, STIG-oriented Linux and Windows images built with Packer and Ansible.",
+        "DISA STIG-hardened RHEL 9 and Windows Server 2022 AMIs built with Packer and Ansible.",
       kind: "images"
     },
     {
@@ -97,33 +105,6 @@ const copy: LabsCopy = {
       links: [{ label: "View repo", href: "https://github.com/hf-monteiro/hfmonteiro" }],
       desc: "Static Next.js site with GitHub Actions checks (build, link check, Lighthouse) deployed to Cloudflare Pages.",
       kind: "web"
-    },
-    {
-      title: "Ansible Tower / Automation Platform Lab",
-      repo: "aws-tf-ansible-tower",
-      links: [{ label: "View repo", href: "https://github.com/hf-monteiro/aws-tf-ansible-tower" }],
-      desc:
-        "Terraform and bootstrap scripts for an Ansible Tower lab on EC2.",
-      kind: "terraform",
-      legacy: true
-    },
-    {
-      title: "Windows Package Repository Lab",
-      repo: "aws-tf-chocolatey",
-      links: [{ label: "View repo", href: "https://github.com/hf-monteiro/aws-tf-chocolatey" }],
-      desc:
-        "Terraform for a Chocolatey-style Windows package repository on EC2.",
-      kind: "terraform",
-      legacy: true
-    },
-    {
-      title: "EC2, ALB, and RDS Terraform Examples",
-      repo: "aws-tf-ec2-simple",
-      links: [{ label: "View repo", href: "https://github.com/hf-monteiro/aws-tf-ec2-simple" }],
-      desc:
-        "Early Terraform examples: EC2, ALB, and RDS primary/replica.",
-      kind: "terraform",
-      legacy: true
     }
   ]
 };
